@@ -12,6 +12,8 @@
 
 [**Simulator Game for Orbs Discord**](https://github.com/stayanowas/simulator-game-for-orbs-discord)
 
+[**Join the Orbs Discord**](https://discord.gg/FRFcvUtjAu)
+
 <div align="center">
 
 <a href="https://github.com/stayanowas/simulator-game-for-orbs-discord">
