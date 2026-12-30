@@ -4,13 +4,9 @@
 
 <img alt="Explore. Create. Learn." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1400&color=E990C5&center=true&vCenter=true&width=420&lines=Hey%2C+welcome+to+my+GitHub!;Explore.+Create.+Learn." />
 
-<a href="https://anime.everyeye.it/notizie/chi-pop-9734-step-my-hero-academia-vigilantes-scopriamolo-793995.html"><img src="https://images.everyeye.it/img-notizie/chi-pop-9734-step-my-hero-academia-vigilantes-scopriamolo-v3-793995-1200x1200.webp" width="160" height="160" alt="Pop☆Step — My Hero Academia: Vigilantes"/></a>
-&nbsp;
 <a href="https://www.espinof.com/anime/nos-despedimos-boku-no-hero-academia-deku-nada-temporada-2-vigilantes-regresara-mucho-antes-esperado-superheroes"><img src="https://i.blogs.es/827505/vigilantes/1200_900.jpeg" width="213" height="160" alt="Pop☆Step — anime portrait"/></a>
 
-<sub><a href="https://vigilante-anime.com/news/20250122_02.html">Pop☆Step · My Hero Academia: Vigilantes</a></sub>
-
-<br/><br/>
+<br/>
 
 [![Repositories](https://img.shields.io/badge/Explore_repositories-E990C5?style=for-the-badge&logo=github&logoColor=white&labelColor=191521)](https://github.com/stayanowas?tab=repositories)
 
@@ -21,10 +17,6 @@
 ## ✦ Featured project
 
 <div align="center">
-
-<a href="https://github.com/stayanowas/simulator-game-for-orbs-discord"><img width="100%" src="assets/orbs-banner.jpg" alt="Orbs — luminous blue and violet sphere, original promotional artwork"/></a>
-
-<br/>
 
 <img width="88" src="https://raw.githubusercontent.com/stayanowas/simulator-game-for-orbs-discord/main/web/assets/orbs-logo.png" alt="Orbs app icon"/>
 
@@ -44,8 +36,6 @@
 [![Releases](https://img.shields.io/badge/Releases-5865F2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/stayanowas/simulator-game-for-orbs-discord/releases)
 [![Discord](https://img.shields.io/badge/Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/FRFcvUtjAu)
 
-<sub>Independent project — not affiliated with Discord.</sub>
-
 </div>
 
 ---
@@ -61,7 +51,5 @@
 <div align="center">
 
 **Thanks for stopping by! ✨**
-
-<sub>Character imagery linked to its original publishers: <a href="https://anime.everyeye.it/notizie/chi-pop-9734-step-my-hero-academia-vigilantes-scopriamolo-793995.html">Everyeye</a> · <a href="https://www.espinof.com/anime/nos-despedimos-boku-no-hero-academia-deku-nada-temporada-2-vigilantes-regresara-mucho-antes-esperado-superheroes">Espinof</a>. Character and anime artwork belong to their respective rights holders.</sub>
 
 </div>
