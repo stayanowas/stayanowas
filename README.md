@@ -6,9 +6,7 @@
 
 <a href="https://anime.everyeye.it/notizie/chi-pop-9734-step-my-hero-academia-vigilantes-scopriamolo-793995.html"><img src="https://images.everyeye.it/img-notizie/chi-pop-9734-step-my-hero-academia-vigilantes-scopriamolo-v3-793995-1200x1200.webp" width="160" height="160" alt="Pop☆Step — My Hero Academia: Vigilantes"/></a>
 &nbsp;
-<a href="https://github.com/stayanowas"><img src="https://avatars.githubusercontent.com/u/135638556?v=4" width="160" height="160" alt="My GitHub avatar"/></a>
-&nbsp;
-<a href="https://www.espinof.com/anime/nos-despedimos-boku-no-hero-academia-deku-nada-temporada-2-vigilantes-regresara-mucho-antes-esperado-superheroes"><img src="https://i.blogs.es/827505/vigilantes/1200_900.jpeg" width="160" alt="Pop☆Step — anime portrait"/></a>
+<a href="https://www.espinof.com/anime/nos-despedimos-boku-no-hero-academia-deku-nada-temporada-2-vigilantes-regresara-mucho-antes-esperado-superheroes"><img src="https://i.blogs.es/827505/vigilantes/1200_900.jpeg" width="213" height="160" alt="Pop☆Step — anime portrait"/></a>
 
 <sub><a href="https://vigilante-anime.com/news/20250122_02.html">Pop☆Step · My Hero Academia: Vigilantes</a></sub>
 
@@ -55,9 +53,6 @@
 ## GitHub activity
 
 <div align="center">
-
-<img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=stayanowas&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&title_color=E990C5&icon_color=A78BFA"/>
-<img width="40%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stayanowas&layout=compact&theme=tokyonight&hide_border=true&title_color=E990C5"/>
 
 <img width="95%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=stayanowas&theme=tokyo-night&hide_border=true&area=true&color=e990c5&line=a78bfa&point=ffffff"/>
 
