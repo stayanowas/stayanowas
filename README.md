@@ -38,16 +38,6 @@
 
 </div>
 
----
-
-## GitHub activity
-
-<div align="center">
-
-<img width="95%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=stayanowas&theme=tokyo-night&hide_border=true&area=true&color=e990c5&line=a78bfa&point=ffffff"/>
-
-</div>
-
 <div align="center">
 
 **Thanks for stopping by! ✨**
